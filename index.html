@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+<title>Metal Sundalo: Pinoy Edition</title>
+<link rel="icon" href="icon.svg">
+<style>
+:root{color-scheme:dark}
+html,body{margin:0;height:100%;background:#101a17;color:#f2ead8;font-family:system-ui,sans-serif;overflow:hidden;touch-action:none;user-select:none;-webkit-user-select:none}
+canvas{display:block;width:100vw;height:100vh;height:100dvh;object-fit:contain}
+#pad{position:fixed;left:0;right:0;bottom:env(safe-area-inset-bottom);display:none;justify-content:space-between;padding:10px}
+#pad div{display:flex;gap:8px;align-items:flex-end}
+button{font:700 14px system-ui;width:62px;height:62px;border-radius:50%;border:2px solid #f2ead8aa;background:#0008;color:#f2ead8;touch-action:none}
+@media (pointer:coarse){#pad{display:flex}}
+</style>
+</head>
+<body>
+<canvas id="c" width="960" height="540" aria-label="Game screen"></canvas>
+<div id="pad">
+  <div><button data-k="left">◀</button><button data-k="right">▶</button><button data-k="duck">▼</button></div>
+  <div><button data-k="bomb">Bomb</button><button data-k="jump">Jump</button><button data-k="fire">Fire</button></div>
+</div>
+<script src="game.js"></script>
+</body>
+</html>
